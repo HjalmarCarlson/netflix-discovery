@@ -1,0 +1,19 @@
+{
+  "name": "netflix-discovery",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Explore 3,759 Netflix films through an interactive taxonomy graph.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.js",
+    "dev": "node build.mjs && node server.js"
+  },
+  "dependencies": {
+    "d3": "7.9.0",
+    "esbuild": "0.24.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
